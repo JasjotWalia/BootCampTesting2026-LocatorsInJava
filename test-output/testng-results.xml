@@ -2,16 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-02T15:25:23 IST" name="Default suite" finished-at="2026-02-02T15:25:30 IST" duration-ms="6908">
+  <suite started-at="2026-02-03T14:11:20 IST" name="Default suite" finished-at="2026-02-03T14:11:38 IST" duration-ms="18567">
     <groups>
     </groups>
-    <test started-at="2026-02-02T15:25:23 IST" name="Default test" finished-at="2026-02-02T15:25:30 IST" duration-ms="6908">
-      <class name="com.Coforge.NegativeTestCases.NegativeTestCasePassword">
-        <test-method signature="Password_Test()[pri:0, instance:com.Coforge.NegativeTestCases.NegativeTestCasePassword@51399530]" started-at="2026-02-02T15:25:23 IST" name="Password_Test" finished-at="2026-02-02T15:25:30 IST" duration-ms="6864" status="PASS">
+    <test started-at="2026-02-03T14:11:20 IST" name="Default test" finished-at="2026-02-03T14:11:38 IST" duration-ms="18567">
+      <class name="com.Coforge.LocatorsDemoTest.LinkTestCaseStudy_AgeCalculate">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.Coforge.LocatorsDemoTest.LinkTestCaseStudy_AgeCalculate@62ddbd7e]" started-at="2026-02-03T14:11:20 IST" name="setUp" finished-at="2026-02-03T14:11:23 IST" duration-ms="3099" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- Password_Test -->
-      </class> <!-- com.Coforge.NegativeTestCases.NegativeTestCasePassword -->
+        </test-method> <!-- setUp -->
+        <test-method signature="ageCalculator()[pri:0, instance:com.Coforge.LocatorsDemoTest.LinkTestCaseStudy_AgeCalculate@62ddbd7e]" started-at="2026-02-03T14:11:23 IST" name="ageCalculator" finished-at="2026-02-03T14:11:38 IST" duration-ms="14807" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ageCalculator -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.Coforge.LocatorsDemoTest.LinkTestCaseStudy_AgeCalculate@62ddbd7e]" started-at="2026-02-03T14:11:38 IST" name="teardown" finished-at="2026-02-03T14:11:38 IST" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.Coforge.LocatorsDemoTest.LinkTestCaseStudy_AgeCalculate -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
